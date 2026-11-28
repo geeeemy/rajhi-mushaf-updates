@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "build": 1,
-  "apk_url": "https://drive.usercontent.google.com/download?id=1u2b3BxOdAnqg-sKQaTIg9SK_2Ss6SZkJ&export=download&authuser=0&confirm=t&uuid=da2f57ff-d8e8-4fc0-983c-035e5b507228&at=AMrWOn0e-XtNevnOKkt-rgx78Yqu%3A1795902492885",
+  "build": 2,
+  "apk_url": "https://drive.usercontent.google.com/download?id=1D4mJGVXhgwaj6DsZ-CKX19OUtNXzDmQm&export=download&authuser=0&confirm=t&uuid=14f982d0-61cb-4185-80a8-5b0b67c5b633&at=AMrWOn0W0-AK9WpSgtooe55unlvt%3A1795903020622",
   "mandatory": false,
-  "notes_ar": "تجربة التحديث داخل التطبيق."
+  "notes_ar": "إضافة التكرار في وضع القراءة، وتحسينات على الأذان."
 }
